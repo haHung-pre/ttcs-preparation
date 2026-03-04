@@ -4,7 +4,7 @@ Thực tập Cơ sở – Kế hoạch & Tiến độ 08 Tuần
 Họ tên: Nguyễn Đức Hà Hùng
 MSSV: B23DCCE039
 Lớp: D23CQCE06-B
-Email: (điền email PTIT của bạn)
+Email: hungndh.b23ce039@stu.ptit.edu.vn
 GitHub username: haHung-pre
 
 2. Đăng ký chủ đề thực tập
